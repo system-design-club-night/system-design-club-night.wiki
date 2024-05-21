@@ -1,5 +1,0 @@
-- https://github.com/system-design-club-night/system-design-club-night/pull/10
-- https://github.com/system-design-club-night/system-design-club-night/pull/9
-- https://github.com/system-design-club-night/system-design-club-night/pull/6
-- https://github.com/system-design-club-night/system-design-club-night/pull/5
-- https://github.com/system-design-club-night/system-design-club-night/pull/4
